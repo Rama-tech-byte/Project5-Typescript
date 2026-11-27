@@ -1,0 +1,11 @@
+body{background:#f5f6f8;color:#212529;font-family:Arial,sans-serif}
+.card{border:0;border-radius:8px;overflow:hidden}
+.card-header{background:#fff;padding:22px}
+.table{min-width:600px}
+.table thead th{background:#f1f3f5}
+.student-name{font-weight:600}
+.class-badge{background:#6c757d}
+.score-high{background:#198754}.score-medium{background:#ffc107;color:#212529}.score-low{background:#dc3545}
+.card-footer{background:#fff;padding:18px;font-weight:600}
+#averageScore{background:#0d6efd;color:#fff;padding:5px 12px;border-radius:5px}
+.empty-row{text-align:center;color:#6c757d;padding:25px!important}

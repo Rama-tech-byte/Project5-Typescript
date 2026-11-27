@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Student Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-dark bg-primary">
+        <div class="container"><span class="navbar-brand fw-bold">Student Dashboard</span></div>
+    </nav>
+    <main class="container my-4">
+        <div class="card shadow-sm">
+            <div class="card-header d-flex justify-content-between align-items-center flex-wrap gap-3">
+                <h2 class="h4 mb-0">Daftar Nilai Siswa</h2>
+                <input id="searchInput" class="form-control" style="max-width:360px" placeholder="Cari nama siswa...">
+            </div>
+            <div class="table-responsive">
+                <table class="table table-striped table-hover align-middle mb-0">
+                    <thead>
+                        <tr>
+                            <th class="text-center">No</th>
+                            <th>Nama Siswa</th>
+                            <th class="text-center">Kelas</th>
+                            <th class="text-center">Nilai (Score)</th>
+                        </tr>
+                    </thead>
+                    <tbody id="studentTableBody"></tbody>
+                </table>
+            </div>
+            <div class="card-footer text-end">Rata-rata Nilai: <strong id="averageScore">0.0</strong></div>
+        </div>
+    </main>
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
